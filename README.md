@@ -1,4 +1,4 @@
-### Hi there 👋, I'm Sundhosh!
+### Hi there 👋, I'm Santhosh!
 
 I am an **ML and AI Developer** passionate about architecting scalable machine learning systems, building advanced **Retrieval-Augmented Generation (RAG) pipelines**, and developing intelligent solutions powered by both **local open-source LLMs and Cloud Frontier Models**.
 
